@@ -1,4 +1,4 @@
-﻿### Lemonade Names
+### Lemonade Names
 ### Created by forbiddenlake
 
 forbiddenlake_lemonade = {
