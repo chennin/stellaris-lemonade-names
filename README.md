@@ -21,6 +21,6 @@ FurtherReading for the original mod.
 # Uploading
 
 ```
-podman run -v $PWD:/code:ro -v steamcmd-data:/data -v steamcmd-root:/root/.local/share/Steam -it steamcmd/steamcmd:debian-12 \
+podman run -v $PWD:/code:ro -v steamcmd-data:/data -v steamcmd-root:/root/.local/share/Steam -it docker.io/steamcmd/steamcmd:debian-13 \
   +login $STEAMUSER +workshop_build_item /code/steamcmd.txt +quit
 ```
